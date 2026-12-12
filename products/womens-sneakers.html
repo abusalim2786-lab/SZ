@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="Casual sneakers. Casual sneakers with a comfortable fit and a clean profile. Easy to wear with jeans, dresses or athleisure.">
+  <meta property="og:title" content="Women&#39;s Sneakers | SZ">
+  <meta property="og:description" content="Casual sneakers — ₹2,299">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=900">
+  <title>Women&#39;s Sneakers | SZ</title>
+  <link rel="stylesheet" href="../style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Women's Sneakers","description":"Casual sneakers with a comfortable fit and a clean profile. Easy to wear with jeans, dresses or athleisure.","image":"https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=900","sku":"SZ-011","category":"Shoes","offers":{"@type":"Offer","priceCurrency":"INR","price":2299,"availability":"https://schema.org/InStock"}}</script>
+</head>
+<body data-root="../" data-product-id="11">
+<header class="header">
+  <a class="logo" href="../index.html">SZ<span>.</span></a>
+  <nav aria-label="Main">
+    <a href="../index.html">Home</a>
+    <a href="../index.html#shop">Shop</a>
+    <a href="../index.html#about">About</a>
+  </nav>
+  <div class="header-actions">
+    <button id="accountBtn">Sign in</button>
+    <button id="cartBtn" class="cart-button">Cart (<span id="cartCount">0</span>)</button>
+  </div>
+</header>
+
+<main class="product-page">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">Home</a><span>/</span>
+    <a href="../index.html#shop">Shop</a><span>/</span>
+    <span aria-current="page">Women&#39;s Sneakers</span>
+  </nav>
+
+  <section class="product-detail">
+    <div class="detail-gallery">
+      <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=900" alt="Women&#39;s Sneakers" data-fallback>
+    </div>
+
+    <div class="detail-info">
+      <p class="eyebrow">Shoes</p>
+      <h1>Women&#39;s Sneakers</h1>
+      <p class="detail-price">₹2,299 <small>Inclusive of all taxes</small></p>
+      <p class="detail-lead">Casual sneakers with a comfortable fit and a clean profile. Easy to wear with jeans, dresses or athleisure.</p>
+      
+      <div class="option-block">
+        <div class="option-label"><span>Size</span><span class="muted" id="chosenSize">Select a size</span></div>
+        <div class="size-options" role="group" aria-label="Size">
+          <button type="button" class="size-btn" data-size="UK 3">UK 3</button>
+          <button type="button" class="size-btn" data-size="UK 4">UK 4</button>
+          <button type="button" class="size-btn" data-size="UK 5">UK 5</button>
+          <button type="button" class="size-btn" data-size="UK 6">UK 6</button>
+          <button type="button" class="size-btn" data-size="UK 7">UK 7</button>
+        </div>
+        <p class="error" id="sizeError" hidden>Please select a size.</p>
+      </div>
+      <div class="option-block">
+        <div class="option-label"><span>Quantity</span></div>
+        <div class="qty qty-lg">
+          <button type="button" id="qtyMinus" aria-label="Decrease quantity">−</button>
+          <span id="qtyVal">1</span>
+          <button type="button" id="qtyPlus" aria-label="Increase quantity">+</button>
+        </div>
+      </div>
+
+      <div class="detail-actions">
+        <button type="button" class="primary" id="addToCartBtn">Add to cart</button>
+        <button type="button" class="outline" id="buyNowBtn">Buy now</button>
+        <button type="button" class="wish-inline" data-wish="11" aria-label="Toggle wishlist"><span class="heart">♡</span></button>
+      </div>
+
+      <ul class="perks">
+        <li>Available to order</li>
+        <li>Save it to your wishlist to come back later</li>
+        <li>Demo store: no real payment is taken</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="detail-more">
+    <div>
+      <h2>Highlights</h2>
+      <ul class="feature-list">
+        <li>Comfortable all-day fit</li>
+        <li>Soft cushioned insole</li>
+        <li>Non-slip outsole</li>
+        <li>Easy lace-up closure</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Product details</h2>
+      <dl class="spec-table">
+        <dt>Product code</dt><dd>SZ-011</dd>
+        <dt>Category</dt><dd>Shoes</dd>
+        <dt>Price</dt><dd>₹2,299</dd>
+        <dt>Sizes</dt><dd>UK 3, UK 4, UK 5, UK 6, UK 7</dd>
+        <dt>Availability</dt><dd>In stock</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section class="related">
+    <p class="eyebrow">You may also like</p>
+    <h2>More from SZ</h2>
+    <div class="product-grid" id="relatedGrid"></div>
+  </section>
+</main>
+
+<footer class="footer">
+  <a class="logo" href="../index.html">SZ<span>.</span></a>
+  <p>© 2026 SZ Shopping. Demo website.</p>
+</footer>
+
+<div id="modalRoot"></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="../products.js"></script>
+<script src="../app.js"></script>
+<script src="../product.js"></script>
+</body>
+</html>

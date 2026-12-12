@@ -4,50 +4,73 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#090909">
+  <meta name="description" content="SZ Shopping: men's and women's fashion, shoes, electronics and electrical home essentials.">
   <title>SZ | Luxury Online Shopping</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body data-root="">
 <header class="header">
-  <a class="logo" href="#home">SZ<span>.</span></a>
-  <nav><a href="#home">Home</a><a href="#shop">Shop</a><a href="#about">About</a></nav>
+  <a class="logo" href="index.html">SZ<span>.</span></a>
+  <nav aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="index.html#shop">Shop</a>
+    <a href="index.html#about">About</a>
+  </nav>
   <div class="header-actions">
     <button id="accountBtn">Sign in</button>
     <button id="cartBtn" class="cart-button">Cart (<span id="cartCount">0</span>)</button>
   </div>
 </header>
+
 <main>
   <section class="hero" id="home">
     <div class="hero-copy">
-      <p class="eyebrow">WELCOME TO SZ SHOPPING</p>
+      <p class="eyebrow">Welcome to SZ Shopping</p>
       <h1>Everyday style.<br><em>Elevated living.</em></h1>
       <p>Explore men's and women's fashion, shoes, electronics and electrical home essentials — all in one place.</p>
       <a class="primary-link" href="#shop">Shop collection</a>
     </div>
-    <div class="hero-art"><div class="circle"></div><div class="hero-logo">SZ</div><div class="floating-note">THE SZ COLLECTION<br><strong>Style meets value</strong></div></div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="circle"></div>
+      <div class="hero-logo">SZ</div>
+      <div class="floating-note">THE SZ COLLECTION<strong>Style meets value</strong></div>
+    </div>
   </section>
+
   <section class="shop-section" id="shop">
-    <div class="section-heading"><div><p class="eyebrow">EXPLORE OUR COLLECTION</p><h2>Shop products</h2></div><span id="resultCount"></span></div>
+    <div class="section-heading">
+      <div><p class="eyebrow">Explore our collection</p><h2>Shop products</h2></div>
+      <span id="resultCount" class="result-count"></span>
+    </div>
     <div class="filters">
-      <input id="searchInput" type="search" placeholder="Search products...">
-      <select id="categoryFilter">
-        <option value="all">All categories</option>
-        <option>Men's Fashion</option>
-        <option>Women's Fashion</option>
-        <option>Shoes</option>
-        <option>Electronics</option>
-        <option>Electricals</option>
-        <option>Accessories</option>
-        <option>Home</option>
+      <input id="searchInput" type="search" placeholder="Search products..." aria-label="Search products">
+      <select id="categoryFilter" aria-label="Category"></select>
+      <select id="sortFilter" aria-label="Sort">
+        <option value="featured">Featured</option>
+        <option value="low">Price: low to high</option>
+        <option value="high">Price: high to low</option>
+        <option value="az">Name: A–Z</option>
       </select>
-      <select id="sortFilter"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="az">Name: A–Z</option></select>
     </div>
     <div class="product-grid" id="productGrid"></div>
   </section>
-  <section class="about" id="about"><p class="eyebrow">ABOUT SZ</p><h2>Good finds for<br><em>everyday living.</em></h2><p>Discover fashion, footwear, technology and useful home essentials. Save favourites and manage your shopping cart.</p></section>
+
+  <section class="about" id="about">
+    <p class="eyebrow">About SZ</p>
+    <h2>Good finds for<br><em>everyday living.</em></h2>
+    <p>Discover fashion, footwear, technology and useful home essentials. Save favourites and manage your shopping cart.</p>
+  </section>
 </main>
-<footer><a class="logo" href="#home">SZ<span>.</span></a><p>© 2026 SZ Shopping. Demo website.</p></footer>
-<div id="modalRoot"></div><div id="toast" class="toast"></div>
-<script src="script.js"></script>
+
+<footer class="footer">
+  <a class="logo" href="index.html">SZ<span>.</span></a>
+  <p>© 2026 SZ Shopping. Demo website.</p>
+</footer>
+
+<div id="modalRoot"></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="products.js"></script>
+<script src="app.js"></script>
+<script src="shop.js"></script>
 </body>
 </html>
