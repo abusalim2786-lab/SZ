@@ -104,18 +104,12 @@ function cartModal() {
       </div>`).join("") : "<p class='muted'>Your cart is empty.</p>"}
     ${rows.length ? `
       <div class="total"><span>Total</span><span>${money(total)}</span></div>
-      <button class="primary wide" id="checkoutBtn">Place demo order</button>
+      <button class="primary wide" id="checkoutBtn">Checkout</button>
       <p class="muted small">Demo only. No real payment is collected.</p>` : ""}
   `);
 
   const checkout = $("#checkoutBtn");
-  if (checkout) checkout.onclick = () => {
-    if (!currentUser) { authModal(); showToast("Please sign in first."); return; }
-    cart = [];
-    saveState();
-    closeModal();
-    showToast("Demo order placed!");
-  };
+  if (checkout) checkout.onclick = () => { location.href = ROOT + "checkout.html"; };
 }
 
 /* ---------- account ---------- */

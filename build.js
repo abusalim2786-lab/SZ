@@ -54,6 +54,7 @@ function page(p) {
     <a href="../index.html">Home</a>
     <a href="../index.html#shop">Shop</a>
     <a href="../index.html#about">About</a>
+    <a href="../order.html">Orders</a>
   </nav>
   <div class="header-actions">
     <button id="accountBtn">Sign in</button>

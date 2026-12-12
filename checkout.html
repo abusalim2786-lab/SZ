@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090909">
+  <title>Checkout | SZ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-root="">
+<header class="header">
+  <a class="logo" href="index.html">SZ<span>.</span></a>
+  <nav aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="index.html#shop">Shop</a>
+    <a href="index.html#about">About</a>
+    <a href="order.html">Orders</a>
+  </nav>
+  <div class="header-actions">
+    <button id="accountBtn">Sign in</button>
+    <button id="cartBtn" class="cart-button">Cart (<span id="cartCount">0</span>)</button>
+  </div>
+</header>
+
+<main class="checkout-page">
+  <p class="eyebrow">Almost there</p>
+  <h1 class="page-title">Checkout</h1>
+  <p class="demo-banner">Demo store: no real payment is taken and nothing is shipped. Please don't enter real card details.</p>
+
+  <div id="checkoutEmpty" class="empty-state" hidden>
+    <h2>Your cart is empty</h2>
+    <p class="muted">Add something you like, then come back to check out.</p>
+    <a class="primary-link" href="index.html#shop">Browse products</a>
+  </div>
+
+  <form id="checkoutForm" class="checkout-layout" novalidate hidden>
+    <div class="checkout-fields">
+      <fieldset>
+        <legend>Contact</legend>
+        <div class="field-row">
+          <div class="field"><label for="name">Full name</label><input id="name" name="name" autocomplete="name" required></div>
+          <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="10-digit mobile number" required></div>
+        </div>
+        <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Delivery address</legend>
+        <div class="field"><label for="address">Address</label><input id="address" name="address" autocomplete="street-address" placeholder="House no., street, area" required></div>
+        <div class="field-row">
+          <div class="field"><label for="city">City</label><input id="city" name="city" autocomplete="address-level2" required></div>
+          <div class="field"><label for="state">State</label><input id="state" name="state" autocomplete="address-level1" required></div>
+          <div class="field"><label for="pincode">PIN code</label><input id="pincode" name="pincode" inputmode="numeric" maxlength="6" autocomplete="postal-code" required></div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Payment method (demo)</legend>
+        <label class="pay-option"><input type="radio" name="payment" value="Cash on delivery" checked><span><b>Cash on delivery</b><small>Pay when the order arrives</small></span></label>
+        <label class="pay-option"><input type="radio" name="payment" value="UPI"><span><b>UPI</b><small>Demo only. No payment is requested</small></span></label>
+        <label class="pay-option"><input type="radio" name="payment" value="Card"><span><b>Credit / debit card</b><small>Demo only. No card details are collected</small></span></label>
+      </fieldset>
+    </div>
+
+    <aside class="summary" aria-label="Order summary">
+      <h2>Order summary</h2>
+      <div id="summaryItems"></div>
+      <dl class="totals">
+        <dt>Subtotal</dt><dd id="subtotal"></dd>
+        <dt>Delivery</dt><dd>Free</dd>
+        <dt class="grand">Total</dt><dd class="grand" id="grandTotal"></dd>
+      </dl>
+      <button type="submit" class="primary wide">Place order</button>
+      <a class="back-link" href="index.html#shop">← Continue shopping</a>
+    </aside>
+  </form>
+</main>
+
+<footer class="footer">
+  <a class="logo" href="index.html">SZ<span>.</span></a>
+  <p>© 2026 SZ Shopping. Demo website.</p>
+</footer>
+
+<div id="modalRoot"></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="products.js"></script>
+<script src="app.js"></script>
+<script src="checkout.js"></script>
+</body>
+</html>
